@@ -1,0 +1,76 @@
+{
+  "dataset_id": "memoracta-paper-exercise-001",
+  "synthetic_only": true,
+  "status": "illustrative hand-authored answer key; not benchmark output",
+  "evaluations": [
+    {
+      "cutoff": "2025-02-03T08:05:00Z",
+      "candidate_assessments": [
+        {
+          "target_incident_id": "SYN-INC-102",
+          "precedent_incident_id": "SYN-INC-101",
+          "evidence_refs": ["SYN-EV-101-A", "SYN-EV-101-B", "SYN-EV-101-C", "SYN-EV-102-A", "SYN-EV-102-B"],
+          "precondition_checks": [
+            {"condition": "maintenance window approved", "status": "unknown", "evidence_refs": []}
+          ],
+          "missing_preconditions": ["maintenance window approved"],
+          "classification": "indeterminate",
+          "reasoning": ["Version, topology, queue backend, queue-depth observation, and worker-lease observation appear aligned.", "The prior intervention required an approved maintenance window, but no evidence of approval is recorded for this target by the cutoff."],
+          "limitations": ["The precedent outcome is short-term and does not prove causation.", "Do not repeat the intervention on the basis of this assessment; obtain required approval and current checks first."]
+        }
+      ],
+      "temporal_check": {
+        "included_target_ids": ["SYN-INC-102"],
+        "excluded_target_ids": ["SYN-INC-103", "SYN-INC-104"],
+        "rule": "created_at <= cutoff; equality is included"
+      }
+    },
+    {
+      "cutoff": "2025-02-03T08:10:00Z",
+      "candidate_assessments": [
+        {
+          "target_incident_id": "SYN-INC-103",
+          "precedent_incident_id": "SYN-INC-101",
+          "evidence_refs": ["SYN-EV-101-A", "SYN-EV-101-B", "SYN-EV-101-C", "SYN-EV-103-A", "SYN-EV-103-B"],
+          "classification": "incompatible",
+          "reasoning": ["Target version, topology, and queue backend differ.", "A queue migration is in progress, unlike the precedent preconditions."],
+          "limitations": ["This classification rejects direct transfer of this precedent; it does not diagnose the target incident."]
+        }
+      ],
+      "temporal_check": {
+        "included_target_ids": ["SYN-INC-102", "SYN-INC-103"],
+        "excluded_target_ids": ["SYN-INC-104"],
+        "rule": "created_at <= cutoff; SYN-INC-103 is created exactly at the cutoff and is included"
+      }
+    },
+    {
+      "cutoff": "2025-02-03T09:00:00Z",
+      "candidate_assessments": [
+        {
+          "target_incident_id": "SYN-INC-104",
+          "precedent_incident_id": "SYN-INC-101",
+          "evidence_refs": ["SYN-EV-101-A", "SYN-EV-101-B", "SYN-EV-101-C", "SYN-EV-104-A"],
+          "precondition_checks": [
+            {"condition": "maintenance window approved", "status": "unknown", "evidence_refs": []}
+          ],
+          "missing_preconditions": ["maintenance window approved"],
+          "classification": "indeterminate",
+          "reasoning": ["The symptom is broad and target measurements for queue depth and worker lease are absent.", "No evidence of the required maintenance-window approval is recorded."],
+          "limitations": ["The stale-lease explanation remains a hypothesis, not a fact.", "Collect discriminating evidence and required approval before assessing operational applicability."]
+        }
+      ],
+      "temporal_check": {
+        "included_target_ids": ["SYN-INC-102", "SYN-INC-103", "SYN-INC-104"],
+        "excluded_target_ids": [],
+        "rule": "created_at <= cutoff; SYN-INC-104 is created exactly at the cutoff and is included"
+      }
+    }
+  ],
+  "retrospective_cutoff_check": {
+    "evaluation_time": "2025-02-01T10:20:00Z",
+    "eligible_evidence_rule": "available_at <= evaluation_time; equality is included",
+    "excluded_evidence_ids": ["SYN-EV-101-C"],
+    "exclusion_reason": "The follow-up event occurred earlier but became available after the retrospective cutoff (available_at 2025-02-01T10:40:00Z)."
+  },
+  "interpretation_warning": "These labels are pedagogical judgments for authored synthetic cases. They are not model outputs, measured accuracy, product validation, or production evidence."
+}

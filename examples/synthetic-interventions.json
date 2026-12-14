@@ -1,0 +1,18 @@
+{
+  "dataset_id": "memoracta-paper-exercise-001",
+  "synthetic_only": true,
+  "interventions": [
+    {
+      "intervention_id": "SYN-ACT-101",
+      "incident_id": "SYN-INC-101",
+      "action": "A fictional operator renewed the worker lease using the local maintenance procedure.",
+      "preconditions": ["version 4.2", "single relay node", "local queue", "maintenance window approved"],
+      "performed_at": "2025-02-01T10:00:00Z",
+      "evidence_refs": ["SYN-EV-101-B"],
+      "outcome_refs": ["SYN-EV-101-C"],
+      "outcome_window": "10 minutes",
+      "outcome_scope": "queue depth only",
+      "causal_claim": false
+    }
+  ]
+}
