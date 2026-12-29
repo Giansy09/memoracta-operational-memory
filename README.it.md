@@ -8,6 +8,10 @@
 
 Questo repository è un **progetto concettuale autonomo con un kit di valutazione**, non il codice sorgente completo di un prodotto commerciale. Contiene materiale esplicativo originale ed esempi interamente sintetici. Non contiene un prodotto eseguibile, connettori, modelli AI o benchmark di produzione.
 
+Per MSP, service desk e supporto applicativo interessati alla revisione basata sulle evidenze.
+
+[Sito ufficiale](https://memoracta-official.pages.dev/) · [Contatti e collaborazione](mailto:memoracta@gmail.com) · [English](README.md)
+
 ## Perché il problema conta
 
 I team spesso trovano un vecchio ticket che sembra familiare. La somiglianza dei sintomi non dimostra che la causa sia la stessa né che sia sicuro ripetere un intervento precedente. Una memoria operativa utile conserva cosa è stato osservato, da dove proviene l’evidenza, cosa è cambiato, cosa è successo dopo e quali condizioni delimitavano il risultato.

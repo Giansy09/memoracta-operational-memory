@@ -8,6 +8,10 @@
 
 This repository is an **independent concept and evaluation kit**, not the complete source code of a commercial product. It contains original explanatory material and wholly synthetic examples. It does not contain a running product, connector, AI model, or production benchmark.
 
+For MSPs, service desks and application support teams exploring evidence-based review.
+
+[Official website](https://memoracta-official.pages.dev/) · [Contact and collaboration](mailto:memoracta@gmail.com) · [Italiano](README.it.md)
+
 ## Why this problem matters
 
 Teams often find an old ticket that looks familiar. Similar symptoms alone do not establish that the same cause is present or that a prior intervention is safe to repeat. Useful operational memory preserves what was observed, where evidence came from, what changed, what happened afterward, and which conditions bounded the result.
